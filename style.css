@@ -1,0 +1,63 @@
+body {
+    font-family: Arial;
+    background-color: #f5f5f5;  /* رصاصي فاتح */
+    margin: 0;
+}
+
+.menu {
+    background-color: #ad1457;  /* كشمير */
+    padding: 15px;
+}
+
+.menu h2 {
+    color: white;
+    display: inline;
+    margin-right: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.home {
+    padding: 50px;
+    text-align: center;
+}
+
+.home a {
+    background-color: #ad1457;  /* زرار كشمير */
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.course {
+    background-color: #e0e0e0;  /* رصاصي */
+    margin: 15px;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #ad1457;  /* خط كشمير */
+}
+
+.footer {
+    background-color: #ad1457;  /* فوتر كشمير */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+    body{
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        margin: 0;
+    }
+    .footer {
+        margin-top: auto;
+    }
